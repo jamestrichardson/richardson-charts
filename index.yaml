@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  test-chart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-10-08T19:58:01.946222145Z"
+    description: A Helm chart for Kubernetes
+    digest: cd337cd0a503c7abcd930924918d016b66b18c90d26658cb51b07739c8289799
+    name: test-chart
+    type: application
+    urls:
+    - https://github.com/jamestrichardson/richardson-charts/releases/download/test-chart-1.1.0/test-chart-1.1.0.tgz
+    version: 1.1.0
+generated: "2025-10-08T19:58:01.946227325Z"
