@@ -1,5 +1,16 @@
 apiVersion: v1
 entries:
+  compreface:
+  - apiVersion: v2
+    appVersion: 0.5.1
+    created: "2025-10-08T20:10:46.503820117Z"
+    description: A Helm chart of compreface
+    digest: f304732f5e8022778b32eaa3b785d5c16d08340f16457ccc897ef62b2b5191a2
+    name: compreface
+    type: application
+    urls:
+    - https://github.com/jamestrichardson/richardson-charts/releases/download/compreface-0.1.0/compreface-0.1.0.tgz
+    version: 0.1.0
   test-chart:
   - apiVersion: v2
     appVersion: 1.16.0
@@ -11,4 +22,4 @@ entries:
     urls:
     - https://github.com/jamestrichardson/richardson-charts/releases/download/test-chart-1.1.0/test-chart-1.1.0.tgz
     version: 1.1.0
-generated: "2025-10-08T19:58:01.946227325Z"
+generated: "2025-10-08T20:10:46.503830847Z"
